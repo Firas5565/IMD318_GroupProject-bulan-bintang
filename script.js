@@ -29,17 +29,17 @@ const colourImage = document.getElementById("colour-image");
 const colourData = {
     Green: {
         description: "Green is a fresh and elegant choice for your family celebration.",
-        image: "images/collections/green-preview.png"
+        image: "green-preview.png"
     },
 
     Blue: {
         description: "Blue is a calm and classic choice for a coordinated family look.",
-        image: "images/collections/blue-preview.png"
+        image: "blue-preview.png"
     },
 
     Purple: {
         description: "Purple brings a graceful touch to your Raya celebration.",
-        image: "images/collections/purple-preview.png"
+        image: "purple-preview.png"
     }
 };
 
